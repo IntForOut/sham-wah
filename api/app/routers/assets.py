@@ -2,7 +2,6 @@ import time
 from fastapi import APIRouter, Depends, HTTPException
 from app.dependencies import get_driver
 from app.schemas.assets import QueryParams, QueryResult
-from app.core.constants import  CONCEPT_LABEL_MAP
 from app import state
 
 from app.core.parsers import row_to_asset
@@ -34,7 +33,7 @@ async def query_assets(
 
 def _build_cypher(params: QueryParams):
 
-    unknown = [c for c in params.concepts if c not in CONCEPT_LABEL_MAP]
+    unknown = [c for c in params.concepts if c not in state.CONCEPT_MAP]
     if unknown:
         raise ValueError(f"Unknown concepts: {unknown}")
     
