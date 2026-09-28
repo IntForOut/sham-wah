@@ -1,13 +1,13 @@
 import * as d3 from "d3";
 import type { NodeDatum } from "./graphTypes";
 
-const CIRCLE_FONT_SIZE = 12;
-const CIRCLE_LINE_HEIGHT = 15;
-const CIRCLE_PX_PER_CHAR = 5.4;
+const CIRCLE_FONT_SIZE = 16;
+const CIRCLE_LINE_HEIGHT = 20;
+const CIRCLE_PX_PER_CHAR = 6.4;
 
-const RECT_FONT_SIZE = 12;
+const RECT_FONT_SIZE = 16;
 const RECT_LINE_HEIGHT = 15;
-const RECT_PX_PER_CHAR = 6.2;
+const RECT_PX_PER_CHAR = 7.2;
 
 export function drawNodeShape(
   group: d3.Selection<SVGGElement, NodeDatum, SVGGElement, unknown>,
@@ -57,9 +57,9 @@ function drawCircleNode(
   if (d.isSelected) {
     sel
       .append("circle")
-      .attr("r", r + 7)
-      .attr("fill", d.color)
-      .attr("opacity", 0.2)
+      .attr("r", r + 10)
+      .attr("fill", "#c4b05f")
+      .attr("opacity", 0.5)
       .attr("class", "glow-ring");
   }
 
@@ -89,7 +89,7 @@ function drawRectNode(
   const padY = 10;
 
   const maxChars = Math.floor((rw - padX * 2) / RECT_PX_PER_CHAR);
-  const lines = wrapText(d.description ?? "", maxChars);
+  const lines = wrapText(d.asset.comment ?? "", maxChars);
 
   const textBlockH = lines.length * RECT_LINE_HEIGHT;
   const rh = textBlockH + padY * 2;

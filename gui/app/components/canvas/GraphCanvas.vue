@@ -3,9 +3,9 @@
     class="relative w-full h-full bg-white dark:bg-gray-900 rounded-lg shadow-sm border border-gray-200 dark:border-gray-800 overflow-hidden"
   >
     <!-- Toolbar on the top-right corner -->
-    <div class="absolute top-4 right-4 z-10 flex flex-col gap-2">
-      <!-- Zoom controls -->
-      <div
+    <!-- <div class="absolute top-4 right-4 z-10 flex flex-col gap-2"> -->
+    <!-- Zoom controls -->
+    <!-- <div
         class="bg-white dark:bg-gray-800 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 p-1"
       >
         <button
@@ -67,10 +67,10 @@
             />
           </svg>
         </button>
-      </div>
+      </div> -->
 
-      <!-- Label toggle -->
-      <div
+    <!-- Label toggle -->
+    <!-- <div
         class="bg-white dark:bg-gray-800 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 p-1"
       >
         <button
@@ -94,7 +94,7 @@
           </svg>
         </button>
       </div>
-    </div>
+    </div> -->
 
     <!-- Info panel -->
     <Transition
@@ -106,11 +106,7 @@
       leave-to-class="opacity-0 -translate-x-2"
     >
       <div v-if="clickedNode" class="absolute top-4 left-4 z-10">
-        <GraphInfoPanel
-          :node="clickedNode"
-          :degree="edgeDegree(clickedNode.id)"
-          @close="clickedNode = null"
-        />
+        <GraphInfoPanel :node="clickedNode" @close="clickedNode = null" />
       </div>
     </Transition>
 
@@ -191,16 +187,16 @@
         <!-- Rect shape for UserFeedback -->
         <span
           v-if="item.shape === 'rect'"
-          class="w-4 h-2.5 rounded-sm flex-shrink-0 border border-gray-400"
+          class="w-5 h-3.5 rounded-sm flex-shrink-0 border border-gray-400"
           style="background: #ffffff"
         />
         <!-- Circle shape for all others -->
         <span
           v-else
-          class="w-2.5 h-2.5 rounded-full flex-shrink-0"
+          class="w-4 h-4 rounded-full flex-shrink-0"
           :style="{ backgroundColor: item.color }"
         />
-        <span class="text-xs text-gray-600 dark:text-gray-400">{{
+        <span class="text-lg text-gray-600 dark:text-gray-400">{{
           item.label
         }}</span>
       </div>
@@ -211,39 +207,28 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed } from "vue";
+import { ref } from "vue";
 import { useGraphStore } from "~/stores/graph-store";
 import { useGraphRenderer } from "~/composables/useGraphRenderer";
-import { TYPE_COLORS } from "~/utils/graph/graphAdapter";
+import { ASSET_TYPE_CONFIG } from "~/utils/graph/assetTypeConfig";
 import GraphInfoPanel from "./GraphInfoPanel.vue";
 
 const LEGEND_ITEMS = [
-  { label: "Data", color: TYPE_COLORS.Dataset, shape: "circle" },
-  {
-    label: "Scientific Paper",
-    color: TYPE_COLORS.ScientificPaper,
-    shape: "circle",
-  },
-  { label: "User Feedback", color: TYPE_COLORS.UserFeedback, shape: "rect" },
+  { label: "Data", ...ASSET_TYPE_CONFIG.Dataset },
+  { label: "Scientific Paper", ...ASSET_TYPE_CONFIG.ScientificPaper },
+  { label: "Process", ...ASSET_TYPE_CONFIG.Process },
+  { label: "Technical Document", ...ASSET_TYPE_CONFIG.TechnicalDocument },
+  { label: "User Feedback", ...ASSET_TYPE_CONFIG.UserFeedback },
 ] as const;
 
 const graphStore = useGraphStore();
 
 const graphContainer = ref<HTMLDivElement | null>(null);
 
-const { showLabels, clickedNode, zoomIn, zoomOut, resetView, toggleLabels } =
-  useGraphRenderer(
-    graphContainer,
-    computed(() => graphStore.graphNodes),
-    computed(() => graphStore.graphEdges),
-  );
+const { graphNodes, graphEdges } = storeToRefs(graphStore);
 
-/** Count edges touching a given node (works before and after d3 resolves string ids) */
-function edgeDegree(nodeId: string): number {
-  return graphStore.graphEdges.filter((l) => {
-    const src = typeof l.source === "string" ? l.source : l.source.id;
-    const tgt = typeof l.target === "string" ? l.target : l.target.id;
-    return src === nodeId || tgt === nodeId;
-  }).length;
-}
+const { showLabels, clickedNode, zoomIn, zoomOut, resetView, toggleLabels } =
+  useGraphRenderer(graphContainer, graphNodes, graphEdges, (node) =>
+    graphStore.toggleNodeExpansion(node.id),
+  );
 </script>

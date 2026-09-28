@@ -1,23 +1,11 @@
 import { defineStore } from "pinia";
 import { ref } from "vue";
-
-import { MOCK_ASSETS } from "~/utils/graph/mockData";
+import type { DigitalAsset } from "~/utils/graph/assetTypes";
 
 export interface QueryResult {
   count: number;
   executionTime: number;
   data: DigitalAsset[];
-}
-
-export interface DigitalAsset {
-  id: string;
-  type: string;
-  name: string;
-  comment: string;
-  publisher?: string;
-  author?: string;
-  pdfUrl?: string;
-  location?: string[];
 }
 
 export interface QueryParams {
@@ -65,28 +53,28 @@ export const useHumanActivitiesStore = defineStore("humanActivities", () => {
     }
   }
 
-  function fetchFromNeo4jMockData(params: QueryParams): Promise<QueryResult> {
-    return new Promise((resolve, reject) => {
-      console.log("Executing mock query with params:", params.concepts);
-      if (!params.concepts.includes("HumanActivity")) {
-        return reject(
-          new Error("The requested concept isn’t available right now."),
-        );
-      }
-      setTimeout(() => {
-        const filtered =
-          params.assetType === "all"
-            ? MOCK_ASSETS
-            : MOCK_ASSETS.filter(
-                (a) => a.type.toLowerCase() === params.assetType.toLowerCase(),
-              );
-        resolve({
-          count: Math.min(filtered.length, params.limit),
-          executionTime: Math.floor(Math.random() * 300) + 50,
-          data: filtered.slice(0, params.limit),
-        });
-      }, 800);
-    });
+  async function fetchFromNeo4jMockData(
+    params: QueryParams,
+  ): Promise<QueryResult> {
+    await new Promise((r) => setTimeout(r, 800));
+
+    const mockData = await $fetch<{ MOCK_ASSETS: DigitalAsset[] }>(
+      "/mock_data.json",
+    );
+    const mockAssets = mockData.MOCK_ASSETS;
+
+    const filtered =
+      params.assetType === "all"
+        ? mockAssets
+        : mockAssets.filter(
+            (a) => a.type.toLowerCase() === params.assetType.toLowerCase(),
+          );
+
+    return {
+      count: Math.min(filtered.length, params.limit),
+      executionTime: Math.floor(Math.random() * 300) + 50,
+      data: filtered.slice(0, params.limit),
+    };
   }
 
   async function fetchFromNeo4j(params: QueryParams): Promise<QueryResult> {
