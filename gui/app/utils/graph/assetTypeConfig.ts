@@ -21,7 +21,7 @@ export const ASSET_TYPE_CONFIG: Record<DigitalAsset["type"], AssetTypeConfig> =
       color: "#F59E0B",
       shape: "rect",
       size: 100,
-      width: 160,
-      height: 60,
+      width: 250,
+      height: 150,
     },
   };

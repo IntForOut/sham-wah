@@ -113,36 +113,11 @@
       </div>
     </div>
 
-    <!-- Filters accordion -->
-    <AppAccordion :default-open="false">
-      <template #icon>
-        <svg
-          class="w-3.5 h-3.5 text-gray-400"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2a1 1 0 01-.293.707L13 13.414V19a1 1 0 01-.553.894l-4 2A1 1 0 017 21v-7.586L3.293 6.707A1 1 0 013 6V4z"
-          />
-        </svg>
-      </template>
-      <template #title>Filters</template>
-      <QueryFilters
-        :is-executing="queryStore.isExecuting"
-        @search="executeQuery"
-        @reset="resetAll"
-      />
-    </AppAccordion>
-
     <!-- Max results — outside filters, controls result count -->
     <div class="flex items-center gap-2">
       <label
         for="results-limit"
-        class="text-xs font-medium text-gray-500 dark:text-gray-400 whitespace-nowrap shrink-0"
+        class="text-base font-medium text-gray-500 dark:text-gray-400 whitespace-nowrap shrink-0"
       >
         Max results
       </label>
@@ -150,7 +125,7 @@
         id="results-limit"
         :value="filterStore.filters.limit"
         :disabled="queryStore.isExecuting"
-        class="w-24 px-2 py-1.5 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white text-xs focus:ring-2 focus:ring-gold-500 dark:focus:ring-gold-400 focus:border-transparent transition-all disabled:opacity-50"
+        class="w-24 px-2 py-1.5 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white text-base focus:ring-2 focus:ring-gold-500 dark:focus:ring-gold-400 focus:border-transparent transition-all disabled:opacity-50"
         @change="
           filterStore.setFilters({
             limit: Number(($event.target as HTMLSelectElement).value),
@@ -166,17 +141,17 @@
     <!-- Results section -->
     <section v-if="queryStore.results || queryStore.error">
       <div class="flex items-center justify-between mb-3">
-        <h3 class="text-sm font-semibold text-gray-900 dark:text-white">
+        <h3 class="text-base font-semibold text-gray-900 dark:text-white">
           Results
           <span
             v-if="queryStore.results"
-            class="ml-1.5 text-xs font-normal text-gray-400 dark:text-gray-500"
+            class="ml-1.5 text-sm font-normal text-gray-400 dark:text-gray-500"
           >
             ({{ queryStore.results.count }})
           </span>
         </h3>
         <button
-          class="flex items-center gap-1 text-xs text-gray-400 dark:text-gray-500 hover:text-red-500 dark:hover:text-red-400 transition-colors"
+          class="flex items-center gap-1 text-base text-gray-400 dark:text-gray-500 hover:text-red-500 dark:hover:text-red-400 transition-colors"
           title="Clear results"
           @click="clearResults"
         >
