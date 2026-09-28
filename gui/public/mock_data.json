@@ -6,7 +6,9 @@
       "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
       "rdfs_label": "Data PhD Kerouanton",
       "type": "Dataset",
-      "publisher": ["LECA et l’EDYTEM"],
+      "publisher": [
+        "LECA et l’EDYTEM"
+      ],
       "location": null,
       "issued": null
     },
@@ -108,7 +110,9 @@
       "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
       "rdfs_label": "Data PhD Kerouanton",
       "type": "Dataset",
-      "publisher": ["LECA et l’EDYTEM"],
+      "publisher": [
+        "LECA et l’EDYTEM"
+      ],
       "location": null,
       "issued": null
     },
@@ -237,7 +241,8 @@
       "type": "ScientificPaper",
       "authorID": "https://doi.org/10.5194/agile-giss-7-2-2026",
       "publisher": "Association of Geographic Information Laboratories in Europe (AGILE)",
-      "publication_year": ""
+      "publication_year": "",
+      "subject": null
     },
     "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024": {
       "id": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
@@ -247,7 +252,15 @@
       "type": "ScientificPaper",
       "authorID": "10.1016/j.jort.2024.100734",
       "publisher": "Journal of Outdoor Recreation and Tourism",
-      "publication_year": ""
+      "publication_year": "",
+      "subject": [
+        "Outdoor recreation",
+        "Spatio-temporal pattern",
+        "Time-geography",
+        "global navigation satellite system",
+        "ST-DBSCAN",
+        "Pauses"
+      ]
     },
     "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri": {
       "id": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
@@ -255,7 +268,7 @@
       "comment": "Analyse -profilage- des données de recherche produites par Colin Kerouanton, notamment de la distribution des valeurs,  (target 1). Le résultat de l'analyse est partagé dans un rapport (target 2)",
       "rdfs_label": null,
       "type": "UserFeedback",
-      "author": ""
+      "author": "ANaciri"
     },
     "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf": {
       "id": "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf",
@@ -263,8 +276,8 @@
       "comment": "",
       "rdfs_label": null,
       "type": "TechnicalDocument",
-      "pdfUrl": "",
-      "author": ""
+      "pdfUrl": "https://github.com/IntForOut/outdoorPressure/blob/main/technical-documents/ProfilageDataPhDKerouanton.pdf",
+      "author": "ANaciri"
     },
     "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24": {
       "id": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
@@ -296,7 +309,13 @@
       "type": "ScientificPaper",
       "authorID": "10.1145/3678717.3691325",
       "publisher": "Association for Computing Machinery",
-      "publication_year": ""
+      "publication_year": "",
+      "subject": [
+        "trajectory aggregation",
+        "global navigation satellite system",
+        "synthetic and real world trajectories",
+        "metrological analysis"
+      ]
     },
     "https://intforout.github.io/outdoorPressure#Outdoorvision": {
       "id": "https://intforout.github.io/outdoorPressure#Outdoorvision",
