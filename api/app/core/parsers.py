@@ -6,6 +6,7 @@ from app.schemas.assets import (
 )
 import re
 
+# les propriétés des noeuds doivent etre ecrit en dur et ne peut pas être recup automatiquement
 
 def split_camel_case(name: str) -> str:
     """Parse les string, remplace tiret par espace, espace entre chaque maj et nombre et date"""
@@ -107,15 +108,15 @@ def row_to_asset(row: dict, node_key: str = "n"):
             return UserFeedbackAsset(
                 **base,
                 type="UserFeedback",
-                author=to_str(props.get(state.RELATIONSHIP_MAP.get("creator")), ""),
+                author=to_str(props.get("ns0__creator", "")),
             )
 
         case "TechnicalDocument":
             return TechnicalDocumentAsset(
                 **base,
                 type="TechnicalDocument",
-                pdfUrl=to_str(props.get(state.RELATIONSHIP_MAP.get("source")), ""),
-                author=to_str(props.get(state.RELATIONSHIP_MAP.get("creator")), ""),
+                pdfUrl=to_str(props.get("ns0__source", "")),
+                author=to_str(props.get("ns0__creator", "")),
             )
 
         case "ScientificPaper":
@@ -125,7 +126,7 @@ def row_to_asset(row: dict, node_key: str = "n"):
                 authorID=to_str(props.get(state.RELATIONSHIP_MAP.get("relatedIdentifier")), ""),
                 publisher=to_str(props.get(state.RELATIONSHIP_MAP.get("publisher")), ""),
                 publication_year=to_str(props.get(state.RELATIONSHIP_MAP.get("publicationYear")), ""),
-                subject=to_str_list(props.get(state.RELATIONSHIP_MAP.get("subject"))),
+                subject=to_str_list(props.get("ns8__subject")),
             )
             
             

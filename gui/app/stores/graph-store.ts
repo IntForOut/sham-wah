@@ -1,6 +1,5 @@
 import { defineStore } from "pinia";
 import { ref, shallowRef } from "vue";
-import { ASSET_BY_ID, MOCK_NEIGHBOR_GRAPHS } from "~/utils/graph/mockData";
 import type { NodeDatum, LinkDatum } from "~/utils/graph/graphTypes";
 import { buildGraphData, type RawEdge } from "~/utils/graph/graphAdapter";
 import { storeToRefs } from "pinia";
@@ -36,6 +35,9 @@ export const useGraphStore = defineStore("graph", () => {
       const { nodes: graphN, links } = buildGraphData(asset, nodes, edges);
       graphNodes.value = graphN;
       graphEdges.value = links;
+
+      console.log("----------GRAPH NEIGHBORS--------------");
+      console.log(graphNodes);
     } catch (e) {
       error.value = e instanceof Error ? e.message : "Failed to load neighbors";
     } finally {
@@ -55,11 +57,21 @@ export const useGraphStore = defineStore("graph", () => {
     depth?: number,
   ): Promise<NeighborGraph> {
     await new Promise((r) => setTimeout(r, 400));
-    const mock = MOCK_NEIGHBOR_GRAPHS[assetId];
+
+    const mockData = await $fetch<{
+      ASSET_BY_ID: Record<string, DigitalAsset>;
+      MOCK_NEIGHBOR_GRAPHS: Record<
+        string,
+        { nodeIds: string[]; edges: RawEdge[] }
+      >;
+    }>("/mock_data.json");
+
+    const mock = mockData.MOCK_NEIGHBOR_GRAPHS[assetId];
     if (!mock) return { nodes: [], edges: [] };
+
     return {
       nodes: mock.nodeIds
-        .map((id) => ASSET_BY_ID[id])
+        .map((id) => mockData.ASSET_BY_ID[id])
         .filter((a): a is DigitalAsset => a !== undefined),
       edges: mock.edges,
     };
