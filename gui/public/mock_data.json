@@ -6,9 +6,7 @@
       "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
       "rdfs_label": "Data PhD Kerouanton",
       "type": "Dataset",
-      "publisher": [
-        "LECA et l’EDYTEM"
-      ],
+      "publisher": ["LECA et l’EDYTEM"],
       "location": null,
       "issued": null
     },
@@ -110,9 +108,7 @@
       "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
       "rdfs_label": "Data PhD Kerouanton",
       "type": "Dataset",
-      "publisher": [
-        "LECA et l’EDYTEM"
-      ],
+      "publisher": ["LECA et l’EDYTEM"],
       "location": null,
       "issued": null
     },
@@ -241,8 +237,7 @@
       "type": "ScientificPaper",
       "authorID": "https://doi.org/10.5194/agile-giss-7-2-2026",
       "publisher": "Association of Geographic Information Laboratories in Europe (AGILE)",
-      "publication_year": "",
-      "subject": null
+      "publication_year": ""
     },
     "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024": {
       "id": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
@@ -252,8 +247,7 @@
       "type": "ScientificPaper",
       "authorID": "10.1016/j.jort.2024.100734",
       "publisher": "Journal of Outdoor Recreation and Tourism",
-      "publication_year": "",
-      "subject": null
+      "publication_year": ""
     },
     "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri": {
       "id": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
@@ -302,8 +296,7 @@
       "type": "ScientificPaper",
       "authorID": "10.1145/3678717.3691325",
       "publisher": "Association for Computing Machinery",
-      "publication_year": "",
-      "subject": null
+      "publication_year": ""
     },
     "https://intforout.github.io/outdoorPressure#Outdoorvision": {
       "id": "https://intforout.github.io/outdoorPressure#Outdoorvision",

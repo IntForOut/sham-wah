@@ -89,7 +89,7 @@ def _build_cypher(params: QueryParams):
     #### Le filtre des types
 
     asset_label = state.ASSET_TYPES_MAP.get(params.assetType, "Resource")
-    activity_labels = [CONCEPT_LABEL_MAP[c] for c in params.concepts]
+    activity_labels = [state.CONCEPT_MAP[c] for c in params.concepts]
 
     match_clause = f"(n:{asset_label})"
     if activity_labels:

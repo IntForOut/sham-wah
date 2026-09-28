@@ -35,6 +35,9 @@ export const useGraphStore = defineStore("graph", () => {
       const { nodes: graphN, links } = buildGraphData(asset, nodes, edges);
       graphNodes.value = graphN;
       graphEdges.value = links;
+
+      console.log("----------GRAPH NEIGHBORS--------------");
+      console.log(graphNodes);
     } catch (e) {
       error.value = e instanceof Error ? e.message : "Failed to load neighbors";
     } finally {

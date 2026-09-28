@@ -18,10 +18,9 @@ ASSET_RELATIONSHIPS = [
     "seeAlso",
     "homepage",
     "creator",
-    "source",
+    "subject",
     "relatedIdentifier",
     "publicationYear",
-    "subject",
 ]
 
 
