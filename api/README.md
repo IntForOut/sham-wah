@@ -22,7 +22,7 @@ pip install -e .
 ## UV
 
 ```bash
-uv run 
+uv run ./app/utils/generate_json.py
 ```
 
 ## Run

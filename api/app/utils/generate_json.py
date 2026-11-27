@@ -12,7 +12,7 @@ OUTPUT_FILE = dossier_cible / "outdoorpressure.json"
 QUERY_PAYLOAD = {
     "concepts": ["HumanActivity"], 
     "assetType": "all",
-    "limit": 10
+    "limit": 20
 }
 
 def generate_data_json():
@@ -68,7 +68,7 @@ def generate_data_json():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_mock_structure, f, indent=2, ensure_ascii=False)
         
-    print(f"Fichier de mock '{OUTPUT_FILE}' généré avec succès ! Il contient {len(all_assets_dict)} assets uniques.")
+    print(f"Fichier de données '{OUTPUT_FILE}' généré avec succès ! Il contient {len(all_assets_dict)} assets uniques.")
 
 if __name__ == "__main__":
     generate_data_json()

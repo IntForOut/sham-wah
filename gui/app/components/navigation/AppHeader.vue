@@ -18,7 +18,7 @@
       <span
         class="ml-3 px-3 py-1 text-sm font-semibold bg-gold-500/10 text-gold-700 dark:bg-gold-400/20 dark:text-gold-300 border border-gold-400/30 rounded-full"
       >
-        KG version - 28 Sept 2026
+        KG version - 27 nov 2026
       </span>
     </div>
 
