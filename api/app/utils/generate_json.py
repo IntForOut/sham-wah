@@ -1,17 +1,21 @@
 import requests
 import json
 import urllib.parse
+from pathlib import Path
 
 API_BASE_URL = "http://localhost:8000"
-OUTPUT_FILE = "mock_data.json"
+chemin_script = Path(__file__).resolve()
+racine_projet = chemin_script.parents[3]
+dossier_cible = racine_projet / "gui" / "public"
+OUTPUT_FILE = dossier_cible / "outdoorpressure.json"
 
 QUERY_PAYLOAD = {
     "concepts": ["HumanActivity"], 
     "assetType": "all",
-    "limit": 10
+    "limit": 20
 }
 
-def generate_mock_data():
+def generate_data_json():
     print(f"Recherche des assets via {API_BASE_URL}/assets/query...")
     query_resp = requests.post(f"{API_BASE_URL}/assets/query", json=QUERY_PAYLOAD)
     query_resp.raise_for_status()
@@ -61,11 +65,10 @@ def generate_mock_data():
         "MOCK_NEIGHBOR_GRAPHS": mock_neighbor_graphs
     }
 
-    # 4. Sauvegarder dans un fichier
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_mock_structure, f, indent=2, ensure_ascii=False)
         
-    print(f"Fichier de mock '{OUTPUT_FILE}' généré avec succès ! Il contient {len(all_assets_dict)} assets uniques.")
+    print(f"Fichier de données '{OUTPUT_FILE}' généré avec succès ! Il contient {len(all_assets_dict)} assets uniques.")
 
 if __name__ == "__main__":
-    generate_mock_data()
+    generate_data_json()

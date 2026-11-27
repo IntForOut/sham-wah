@@ -59,9 +59,22 @@ export const useHumanActivitiesStore = defineStore("humanActivities", () => {
     await new Promise((r) => setTimeout(r, 800));
 
     const mockData = await $fetch<{ MOCK_ASSETS: DigitalAsset[] }>(
-      "/mock_data.json",
+      "/outdoorpressure.json",
     );
     const mockAssets = mockData.MOCK_ASSETS;
+    // console.log(params.concepts);
+    // c'est equa a HumanActivity
+
+    const isHumanActivity =
+      Array.isArray(params.concepts) &&
+      params.concepts.length === 1 &&
+      params.concepts[0]?.toLowerCase() === "humanactivity";
+
+    if (!isHumanActivity) {
+      throw new Error(
+        `There are no digital assets in the Knowledge Graph that currently represent ${params.concepts[0] ?? "this concept"}`,
+      );
+    }
 
     const filtered =
       params.assetType === "all"

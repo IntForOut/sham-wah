@@ -4,7 +4,7 @@
       "id": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
       "name": "Kerouanton Survey Field Campaign Tracks GNSS 20142015",
       "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
-      "rdfs_label": "Data PhD Kerouanton",
+      "rdfs_label": null,
       "type": "Dataset",
       "publisher": [
         "LECA et l’EDYTEM"
@@ -101,6 +101,16 @@
       "publisher": null,
       "location": null,
       "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#Outdoorvision",
+      "name": "Outdoorvision",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
     }
   ],
   "ASSET_BY_ID": {
@@ -108,7 +118,7 @@
       "id": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
       "name": "Kerouanton Survey Field Campaign Tracks GNSS 20142015",
       "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
-      "rdfs_label": "Data PhD Kerouanton",
+      "rdfs_label": null,
       "type": "Dataset",
       "publisher": [
         "LECA et l’EDYTEM"
@@ -206,12 +216,44 @@
       "location": null,
       "issued": null
     },
+    "https://intforout.github.io/outdoorPressure#Outdoorvision": {
+      "id": "https://intforout.github.io/outdoorPressure#Outdoorvision",
+      "name": "Outdoorvision",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024": {
+      "id": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
+      "name": "Journal Of Outdoor Recreation And Tourism Kerouanton Et Al 2024",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "ScientificPaper",
+      "authorID": "https://doi.org/10.1016/j.jort.2024.100734",
+      "publisher": "",
+      "publication_year": "",
+      "subject": null
+    },
     "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026": {
       "id": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
       "name": "Compute Human Wildlife Encounters Bauges 2026",
       "comment": "Workflow for detecting Human-Chamois Encounter from GNSS trajectories stored in a Github Repository. The workflow combines Python processing, PostgreSQL/PostGIS spatial queries, and visibility analysis tools. It has been applied in the  Area of the National Game and Wildlife Reserve of the Bauges Massif.\n\nThe pipeline integrates several components:\n\n - Trajectory management using the Tracklib library\n - Encounter detection steps implemented in PostgreSQL/PostGIS\n - Intervisibility analysis performed with the QGIS Visibility Analysis plugin \n - Adapted modules from the ORTEGA package (KG maintainer: no informations about it, need to ask the author)\n\nIt uses data from:\n\n - BD Topo road network data in the Bauges area\n - The 25 m resolution BD Alti digital elevation model (not within th KG yet)\n- Chamois trajectories hosted on Movebank (dataset ID: 3336284355) originating from a long-term Capture–Mark–Recapture monitoring program\n- Human trajectories are sourced from crowdsourced outdoor activity platforms accessed via API CampToCamp, GPSRando, Strava, Visu and VTTour (not within th KG yet) and from a survey project (Kerouanton, 2020)\n\nDue to privacy constraints on human GNSS data, the full dataset cannot be publicly released.\n\nGitHub repository: https://github.com/IntForOut/Human_Wildlife_Encounter_Detection",
       "rdfs_label": null,
       "type": "Process"
+    },
+    "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026": {
+      "id": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+      "name": "Dawson Et Al Detecting Human Wildlife Encounters AGILE 2026",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "ScientificPaper",
+      "authorID": "https://doi.org/10.5194/agile-giss-7-2-2026",
+      "publisher": "",
+      "publication_year": "",
+      "subject": null
     },
     "https://intforout.github.io/outdoorPressure#Movebank": {
       "id": "https://intforout.github.io/outdoorPressure#Movebank",
@@ -232,35 +274,6 @@
       "publisher": null,
       "location": null,
       "issued": null
-    },
-    "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026": {
-      "id": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-      "name": "Dawson Et Al Detecting Human Wildlife Encounters AGILE 2026",
-      "comment": "",
-      "rdfs_label": null,
-      "type": "ScientificPaper",
-      "authorID": "https://doi.org/10.5194/agile-giss-7-2-2026",
-      "publisher": "Association of Geographic Information Laboratories in Europe (AGILE)",
-      "publication_year": "",
-      "subject": null
-    },
-    "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024": {
-      "id": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
-      "name": "Journal Of Outdoor Recreation And Tourism Kerouanton Et Al 2024",
-      "comment": "",
-      "rdfs_label": "Kerouanton et al 2024",
-      "type": "ScientificPaper",
-      "authorID": "10.1016/j.jort.2024.100734",
-      "publisher": "Journal of Outdoor Recreation and Tourism",
-      "publication_year": "",
-      "subject": [
-        "Outdoor recreation",
-        "Spatio-temporal pattern",
-        "Time-geography",
-        "global navigation satellite system",
-        "ST-DBSCAN",
-        "Pauses"
-      ]
     },
     "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri": {
       "id": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
@@ -305,27 +318,12 @@
       "id": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
       "name": "SIGSPATIAL 24 Van Damme Et Al 2024",
       "comment": "",
-      "rdfs_label": "A metrological analysis of a modular and iterative aggregation algorithm of GNSS trajectories",
-      "type": "ScientificPaper",
-      "authorID": "10.1145/3678717.3691325",
-      "publisher": "Association for Computing Machinery",
-      "publication_year": "",
-      "subject": [
-        "trajectory aggregation",
-        "global navigation satellite system",
-        "synthetic and real world trajectories",
-        "metrological analysis"
-      ]
-    },
-    "https://intforout.github.io/outdoorPressure#Outdoorvision": {
-      "id": "https://intforout.github.io/outdoorPressure#Outdoorvision",
-      "name": "Outdoorvision",
-      "comment": "",
       "rdfs_label": null,
-      "type": "Dataset",
-      "publisher": null,
-      "location": null,
-      "issued": null
+      "type": "ScientificPaper",
+      "authorID": "https://doi.org/10.1145/3678717.3691325",
+      "publisher": "",
+      "publication_year": "",
+      "subject": null
     },
     "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest": {
       "id": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
@@ -341,21 +339,41 @@
   "MOCK_NEIGHBOR_GRAPHS": {
     "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015": {
       "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
         "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+        "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
         "https://intforout.github.io/outdoorPressure#Movebank",
         "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
         "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
-        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-        "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-        "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
         "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
         "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf"
       ],
       "edges": [
         {
+          "source": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+          "target": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
+          "label": "ns0__isReferencedBy"
+        },
+        {
           "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
           "target": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
           "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns3__generated"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns0__references"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
@@ -373,29 +391,9 @@
           "label": "ns3__used"
         },
         {
-          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-          "label": "ns0__isReferencedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "label": "ns0__references"
-        },
-        {
           "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
           "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
           "label": "ns3__wasGeneratedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-          "label": "ns3__generated"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
-          "target": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
-          "label": "ns0__isReferencedBy"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
@@ -420,8 +418,8 @@
     "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024": {
       "nodeIds": [
         "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
-        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
         "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
         "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
         "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
         "https://intforout.github.io/outdoorPressure#Outdoorvision"
@@ -434,6 +432,11 @@
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "label": "ns3__generated"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
           "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
           "label": "ns3__specializationOf"
         },
@@ -441,11 +444,6 @@
           "source": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
           "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
           "label": "ns3__wasGeneratedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
-          "target": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
-          "label": "ns3__generated"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
@@ -470,43 +468,13 @@
     },
     "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024": {
       "nodeIds": [
-        "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-        "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
         "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
-        "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
-        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24"
+        "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+        "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+        "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial"
       ],
       "edges": [
-        {
-          "source": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
-          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-          "label": "ns0__isReferencedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
-          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-          "label": "ns0__isReferencedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
-          "label": "ns7__target"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
-          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-          "label": "ns7__target"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-          "target": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
-          "label": "ns0__references"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
-          "target": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
-          "label": "ns0__references"
-        },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
           "target": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
@@ -521,23 +489,63 @@
           "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
           "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
           "label": "ns3__specializationOf"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "target": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "target": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns7__target"
         }
       ]
     },
     "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014": {
       "nodeIds": [
         "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+        "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
         "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
         "https://intforout.github.io/outdoorPressure#Movebank",
-        "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
-        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-        "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters"
+        "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025"
       ],
       "edges": [
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
           "target": "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
           "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns3__generated"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns0__references"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
@@ -555,24 +563,9 @@
           "label": "ns3__used"
         },
         {
-          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-          "label": "ns0__isReferencedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "label": "ns0__references"
-        },
-        {
           "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
           "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
           "label": "ns3__wasGeneratedBy"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-          "label": "ns3__generated"
         }
       ]
     },
@@ -588,9 +581,9 @@
       ],
       "edges": [
         {
-          "source": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
-          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
-          "label": "ns3__wasGeneratedBy"
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "label": "ns3__generated"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
@@ -603,16 +596,16 @@
           "label": "ns3__specializationOf"
         },
         {
-          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
-          "target": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
-          "label": "ns3__generated"
+          "source": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "label": "ns3__wasGeneratedBy"
         }
       ]
     },
     "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters": {
       "nodeIds": [
-        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
         "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
         "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
         "https://intforout.github.io/outdoorPressure#Movebank",
         "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
@@ -620,9 +613,9 @@
       ],
       "edges": [
         {
-          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-          "label": "ns0__isReferencedBy"
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns3__generated"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
@@ -633,16 +626,6 @@
           "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
           "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
           "label": "ns0__references"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
-          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-          "label": "ns0__references"
-        },
-        {
-          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
-          "label": "ns3__wasGeneratedBy"
         },
         {
           "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
@@ -665,9 +648,43 @@
           "label": "ns3__used"
         },
         {
-          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns3__wasGeneratedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
           "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
-          "label": "ns3__generated"
+          "label": "ns0__references"
+        }
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#Outdoorvision": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+        "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#Outdoorvision",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns0__hasPart"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns7__target"
         }
       ]
     }

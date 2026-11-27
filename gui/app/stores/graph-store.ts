@@ -64,7 +64,7 @@ export const useGraphStore = defineStore("graph", () => {
         string,
         { nodeIds: string[]; edges: RawEdge[] }
       >;
-    }>("/mock_data.json");
+    }>("/outdoorpressure.json");
 
     const mock = mockData.MOCK_NEIGHBOR_GRAPHS[assetId];
     if (!mock) return { nodes: [], edges: [] };
