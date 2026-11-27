@@ -59,7 +59,7 @@ export const useHumanActivitiesStore = defineStore("humanActivities", () => {
     await new Promise((r) => setTimeout(r, 800));
 
     const mockData = await $fetch<{ MOCK_ASSETS: DigitalAsset[] }>(
-      "/mock_data.json",
+      "/outdoorpressure.json",
     );
     const mockAssets = mockData.MOCK_ASSETS;
 
