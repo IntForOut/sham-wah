@@ -1,0 +1,675 @@
+{
+  "MOCK_ASSETS": [
+    {
+      "id": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+      "name": "Kerouanton Survey Field Campaign Tracks GNSS 20142015",
+      "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
+      "rdfs_label": "Data PhD Kerouanton",
+      "type": "Dataset",
+      "publisher": [
+        "LECA et l’EDYTEM"
+      ],
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#SkiLiftCountersMontBlanc2008To2024",
+      "name": "Ski Lift Counters Mont Blanc 2008 To 2024",
+      "comment": "Counting data for each ski lift, including their locations (start and end points), over a 10-year period (one file per year).",
+      "rdfs_label": "Ski Lift Ridership Counts in the CMB Area.",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#StravaHeatMap",
+      "name": "Strava Heat Map",
+      "comment": "Montre les activités publiques agrégées au cours de l'année passée dans Strava",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+      "name": "OV Tracks Mont Blanc Bauges 2024",
+      "comment": "A set of tracks issued from Outdoorvision. GPS traces from outdoorvison are cleaned and filtered",
+      "rdfs_label": "Outdoorvision export in Bauges and Mont Blanc in 2024",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#StravaMetroTracksMontBlanc2024",
+      "name": "Strava Metro Tracks Mont Blanc 2024",
+      "comment": "",
+      "rdfs_label": "Strava MontBlanc 2024",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+      "name": "Merged Tracks Vincennes 2024",
+      "comment": "Merged tracks generated with the Track collection from Vincennes in 2024 by the MIAA algorithm",
+      "rdfs_label": "Merged tracks in Vincennes",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
+      "name": "Strava Tracks Bauges 2014",
+      "comment": "",
+      "rdfs_label": "Strava Bauges 2014",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#StravaMetro",
+      "name": "Strava Metro",
+      "comment": "Strava data anonymized, with different agregates that can be specified through a platform ",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+      "name": "Pedestrian Mobility Graph 3 Zones Bauges Chamonix 2020 24",
+      "comment": "Jeu qui retrace l’empreinte humaine liée à l’activité de randonnée sous la forme des chemins communément empruntés, sur 3 petites zones de la Réserve nationale de chasse et de faune sauvage (RNCFS) des Bauges et la vallée de Chamonix-Mont Blanc. Les données sont modélisées sous la forme d’un graphe où la géométrie des arcs correspond aux segments de chemin reconstruits à partir des trajectoires. Les grilles de densité caractérisent l'espace suivant le nombre distincts de traces brutes sur des cellules de 2m sur 2m (inférieure au niveau de détail du chemin)\n\nCe jeu de données est construit à partir d'un ensemble de traces observées lors d’activités de plein air, données Outdoorvision, à l’aide d’un workflow dédié implémenté dans la librairie open source « footprint2graph ».\n\n        3 réseaux générés au Plan de la Limace (Bauges), à Planpraz et Plan de l'Aiguille (Chamnix).\n",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    {
+      "id": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+      "name": "Data Human Chamois Encounters",
+      "comment": "718 real encounters. The geometries are saved as WKT (CRS 2154). Only included real encounters as they are likely enough to work with and potential encounters drastically increase amount of data, also they may need some explanation for why they have 2 different dates.",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    }
+  ],
+  "ASSET_BY_ID": {
+    "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015": {
+      "id": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+      "name": "Kerouanton Survey Field Campaign Tracks GNSS 20142015",
+      "comment": "Questionnaires de campagnes de terrain et traces GNSS ciblant la pratique de la randonnée dans le PNR du Massif des Bauges",
+      "rdfs_label": "Data PhD Kerouanton",
+      "type": "Dataset",
+      "publisher": [
+        "LECA et l’EDYTEM"
+      ],
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#SkiLiftCountersMontBlanc2008To2024": {
+      "id": "https://intforout.github.io/outdoorPressure#SkiLiftCountersMontBlanc2008To2024",
+      "name": "Ski Lift Counters Mont Blanc 2008 To 2024",
+      "comment": "Counting data for each ski lift, including their locations (start and end points), over a 10-year period (one file per year).",
+      "rdfs_label": "Ski Lift Ridership Counts in the CMB Area.",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#StravaHeatMap": {
+      "id": "https://intforout.github.io/outdoorPressure#StravaHeatMap",
+      "name": "Strava Heat Map",
+      "comment": "Montre les activités publiques agrégées au cours de l'année passée dans Strava",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024": {
+      "id": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+      "name": "OV Tracks Mont Blanc Bauges 2024",
+      "comment": "A set of tracks issued from Outdoorvision. GPS traces from outdoorvison are cleaned and filtered",
+      "rdfs_label": "Outdoorvision export in Bauges and Mont Blanc in 2024",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#StravaMetroTracksMontBlanc2024": {
+      "id": "https://intforout.github.io/outdoorPressure#StravaMetroTracksMontBlanc2024",
+      "name": "Strava Metro Tracks Mont Blanc 2024",
+      "comment": "",
+      "rdfs_label": "Strava MontBlanc 2024",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024": {
+      "id": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+      "name": "Merged Tracks Vincennes 2024",
+      "comment": "Merged tracks generated with the Track collection from Vincennes in 2024 by the MIAA algorithm",
+      "rdfs_label": "Merged tracks in Vincennes",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014": {
+      "id": "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
+      "name": "Strava Tracks Bauges 2014",
+      "comment": "",
+      "rdfs_label": "Strava Bauges 2014",
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#StravaMetro": {
+      "id": "https://intforout.github.io/outdoorPressure#StravaMetro",
+      "name": "Strava Metro",
+      "comment": "Strava data anonymized, with different agregates that can be specified through a platform ",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24": {
+      "id": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+      "name": "Pedestrian Mobility Graph 3 Zones Bauges Chamonix 2020 24",
+      "comment": "Jeu qui retrace l’empreinte humaine liée à l’activité de randonnée sous la forme des chemins communément empruntés, sur 3 petites zones de la Réserve nationale de chasse et de faune sauvage (RNCFS) des Bauges et la vallée de Chamonix-Mont Blanc. Les données sont modélisées sous la forme d’un graphe où la géométrie des arcs correspond aux segments de chemin reconstruits à partir des trajectoires. Les grilles de densité caractérisent l'espace suivant le nombre distincts de traces brutes sur des cellules de 2m sur 2m (inférieure au niveau de détail du chemin)\n\nCe jeu de données est construit à partir d'un ensemble de traces observées lors d’activités de plein air, données Outdoorvision, à l’aide d’un workflow dédié implémenté dans la librairie open source « footprint2graph ».\n\n        3 réseaux générés au Plan de la Limace (Bauges), à Planpraz et Plan de l'Aiguille (Chamnix).\n",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters": {
+      "id": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+      "name": "Data Human Chamois Encounters",
+      "comment": "718 real encounters. The geometries are saved as WKT (CRS 2154). Only included real encounters as they are likely enough to work with and potential encounters drastically increase amount of data, also they may need some explanation for why they have 2 different dates.",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026": {
+      "id": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+      "name": "Compute Human Wildlife Encounters Bauges 2026",
+      "comment": "Workflow for detecting Human-Chamois Encounter from GNSS trajectories stored in a Github Repository. The workflow combines Python processing, PostgreSQL/PostGIS spatial queries, and visibility analysis tools. It has been applied in the  Area of the National Game and Wildlife Reserve of the Bauges Massif.\n\nThe pipeline integrates several components:\n\n - Trajectory management using the Tracklib library\n - Encounter detection steps implemented in PostgreSQL/PostGIS\n - Intervisibility analysis performed with the QGIS Visibility Analysis plugin \n - Adapted modules from the ORTEGA package (KG maintainer: no informations about it, need to ask the author)\n\nIt uses data from:\n\n - BD Topo road network data in the Bauges area\n - The 25 m resolution BD Alti digital elevation model (not within th KG yet)\n- Chamois trajectories hosted on Movebank (dataset ID: 3336284355) originating from a long-term Capture–Mark–Recapture monitoring program\n- Human trajectories are sourced from crowdsourced outdoor activity platforms accessed via API CampToCamp, GPSRando, Strava, Visu and VTTour (not within th KG yet) and from a survey project (Kerouanton, 2020)\n\nDue to privacy constraints on human GNSS data, the full dataset cannot be publicly released.\n\nGitHub repository: https://github.com/IntForOut/Human_Wildlife_Encounter_Detection",
+      "rdfs_label": null,
+      "type": "Process"
+    },
+    "https://intforout.github.io/outdoorPressure#Movebank": {
+      "id": "https://intforout.github.io/outdoorPressure#Movebank",
+      "name": "Movebank",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025": {
+      "id": "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+      "name": "BDTOPO Sentiers Bauges 2025",
+      "comment": "Classe=Tronçon de route, Nature=Sentier",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026": {
+      "id": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+      "name": "Dawson Et Al Detecting Human Wildlife Encounters AGILE 2026",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "ScientificPaper",
+      "authorID": "https://doi.org/10.5194/agile-giss-7-2-2026",
+      "publisher": "Association of Geographic Information Laboratories in Europe (AGILE)",
+      "publication_year": "",
+      "subject": null
+    },
+    "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024": {
+      "id": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
+      "name": "Journal Of Outdoor Recreation And Tourism Kerouanton Et Al 2024",
+      "comment": "",
+      "rdfs_label": "Kerouanton et al 2024",
+      "type": "ScientificPaper",
+      "authorID": "10.1016/j.jort.2024.100734",
+      "publisher": "Journal of Outdoor Recreation and Tourism",
+      "publication_year": "",
+      "subject": [
+        "Outdoor recreation",
+        "Spatio-temporal pattern",
+        "Time-geography",
+        "global navigation satellite system",
+        "ST-DBSCAN",
+        "Pauses"
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri": {
+      "id": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
+      "name": "Profilage Donnees Kerouanton A Naciri",
+      "comment": "Analyse -profilage- des données de recherche produites par Colin Kerouanton, notamment de la distribution des valeurs,  (target 1). Le résultat de l'analyse est partagé dans un rapport (target 2)",
+      "rdfs_label": null,
+      "type": "UserFeedback",
+      "author": "ANaciri"
+    },
+    "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf": {
+      "id": "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf",
+      "name": "Profilage Data Ph D Kerouanton.pdf",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "TechnicalDocument",
+      "pdfUrl": "https://github.com/IntForOut/outdoorPressure/blob/main/technical-documents/ProfilageDataPhDKerouanton.pdf",
+      "author": "ANaciri"
+    },
+    "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24": {
+      "id": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+      "name": "Compute Pedestrian Mobility Graph 3 Zones Bauges Chamonix 2020 24",
+      "comment": "Mise en oeuvre du technical Process ComputePedestrainMobilityGraph sur trois zones des Bauges et de Chammonix sur la période 2020-24. \nLes paramètres utilisés pour le pipeline sur les différentes zones sont indiquées dans les exemples : https://github.com/umrlastig/footprint2graph/tree/main/data/config*.yml\n\nLes données GNSS utilisées pour construire ce jeu de données ont été produites et délivrées par la plateforme Outdoorvision (service fournissant des traces partagées volontairement par des utilisateurs lors de leurs activités de plein air), plateforme soutenue par le Pôle Ressources National Sports de Nature (Prnsn). Les traces ont été extraites de la plateforme, après nettoyage, filtrage et anonymisation.",
+      "rdfs_label": null,
+      "type": "Process"
+    },
+    "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph": {
+      "id": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+      "name": "Compute Pedestrian Mobility Graph",
+      "comment": "Workflow visant à dériver un graphe représentant de généralisée la mobilité effective de tous les randonneurs sur une zone donnée pendant une période donnée, à partir de traces GPS et de données géographiques de contexte. \nIl est implémenté dans la librairie open source « footprint2graph », .\nDépôt Logiciel : https://github.com/umrlastig/footprint2graph\nNotebooks associés : https://footprint2graph.readthedocs.io/en/latest/examples/index.html#reseaux-de-mobilite-pedestre\nParamètres : https://github.com/umrlastig/footprint2graph/tree/main/data/config*.yml",
+      "rdfs_label": null,
+      "type": "Process"
+    },
+    "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial": {
+      "id": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+      "name": "Review Paper Van Damme Et Al Merge Tracks 2024 SIG Spatial",
+      "comment": "An interesting paper which can be used as baseline for comparison in IntForOut project",
+      "rdfs_label": null,
+      "type": "UserFeedback",
+      "author": ""
+    },
+    "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024": {
+      "id": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+      "name": "SIGSPATIAL 24 Van Damme Et Al 2024",
+      "comment": "",
+      "rdfs_label": "A metrological analysis of a modular and iterative aggregation algorithm of GNSS trajectories",
+      "type": "ScientificPaper",
+      "authorID": "10.1145/3678717.3691325",
+      "publisher": "Association for Computing Machinery",
+      "publication_year": "",
+      "subject": [
+        "trajectory aggregation",
+        "global navigation satellite system",
+        "synthetic and real world trajectories",
+        "metrological analysis"
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#Outdoorvision": {
+      "id": "https://intforout.github.io/outdoorPressure#Outdoorvision",
+      "name": "Outdoorvision",
+      "comment": "",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    },
+    "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest": {
+      "id": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+      "name": "Traces Acquisition Multi Sensors And Ground Truth Path In Dense Forest",
+      "comment": "The goal of this dataset is to provide in-situ ground truth data to validate an algorithm for fusing GNSS tracks. This dataset is composed of two datasets, each defined by a metadata file. The first was (file tracks_multi_sensors_vincennes_forest.gpkg) contains GNSS tracks and was collected by two researchers using a strict data collection protocol, following the same path at times precisely and at other times with slight deviations. The second (file ground_truth_dense_forest_path.txt) was collected by a group of students and represents ground truth data for the same path in dense forest. English (2025). Within the research portal distribution, additional files correspond to standard metadata (ISO 19115/19139 XML format, includes station details, measurement uncertainties, and spatial extent), some of which are not inserted in this KG",
+      "rdfs_label": null,
+      "type": "Dataset",
+      "publisher": null,
+      "location": null,
+      "issued": null
+    }
+  },
+  "MOCK_NEIGHBOR_GRAPHS": {
+    "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+        "https://intforout.github.io/outdoorPressure#Movebank",
+        "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+        "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
+        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+        "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+        "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
+        "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
+        "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#Movebank",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns3__wasGeneratedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns3__generated"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+          "target": "https://intforout.github.io/outdoorPressure#JournalOfOutdoorRecreationAndTourismKerouantonEtAl2024",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
+          "target": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+          "label": "ns7__target"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ProfilageDonneesKerouantonANaciri",
+          "target": "https://intforout.github.io/outdoorPressure#ProfilageDataPhDKerouanton.pdf",
+          "label": "ns7__target"
+        }
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#SkiLiftCountersMontBlanc2008To2024": {
+      "nodeIds": [],
+      "edges": []
+    },
+    "https://intforout.github.io/outdoorPressure#StravaHeatMap": {
+      "nodeIds": [],
+      "edges": []
+    },
+    "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+        "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+        "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+        "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+        "https://intforout.github.io/outdoorPressure#Outdoorvision"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+          "label": "ns3__specializationOf"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "label": "ns3__wasGeneratedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "label": "ns3__generated"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns7__target"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns7__target"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#Outdoorvision",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns0__hasPart"
+        }
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#StravaMetroTracksMontBlanc2024": {
+      "nodeIds": [],
+      "edges": []
+    },
+    "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+        "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+        "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+          "label": "ns7__target"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ReviewPaperVanDammeEtAlMergeTracks2024SIGSpatial",
+          "target": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "label": "ns7__target"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "target": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#SIGSPATIAL24VanDammeEtAl2024",
+          "target": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+          "target": "https://intforout.github.io/outdoorPressure#MergedTracksVincennes2024",
+          "label": "ns3__generated"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+          "target": "https://intforout.github.io/outdoorPressure#TracesAcquisitionMultiSensorsAndGroundTruthPathInDenseForest",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+          "label": "ns3__specializationOf"
+        }
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+        "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+        "https://intforout.github.io/outdoorPressure#Movebank",
+        "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+        "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#Movebank",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns3__wasGeneratedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns3__generated"
+        }
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#StravaMetro": {
+      "nodeIds": [],
+      "edges": []
+    },
+    "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+        "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+        "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "label": "ns3__wasGeneratedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#OVTracksMontBlancBauges2024",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph",
+          "label": "ns3__specializationOf"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputePedestrianMobilityGraph3ZonesBaugesChamonix2020-24",
+          "target": "https://intforout.github.io/outdoorPressure#PedestrianMobilityGraph3ZonesBaugesChamonix-2020-24",
+          "label": "ns3__generated"
+        }
+      ]
+    },
+    "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters": {
+      "nodeIds": [
+        "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+        "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+        "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+        "https://intforout.github.io/outdoorPressure#Movebank",
+        "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+        "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014"
+      ],
+      "edges": [
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "label": "ns0__isReferencedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DawsonEtAlDetectingHumanWildlifeEncountersAGILE2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns0__references"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "target": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "label": "ns3__wasGeneratedBy"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#KerouantonSurveyFieldCampaignTracksGNSS20142015",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#Movebank",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#BDTOPOSentiersBauges2025",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#StravaTracksBauges2014",
+          "label": "ns3__used"
+        },
+        {
+          "source": "https://intforout.github.io/outdoorPressure#ComputeHumanWildlifeEncountersBauges2026",
+          "target": "https://intforout.github.io/outdoorPressure#DataHumanChamoisEncounters",
+          "label": "ns3__generated"
+        }
+      ]
+    }
+  }
+}
