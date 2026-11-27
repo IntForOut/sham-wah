@@ -68,8 +68,9 @@ const navItems: Array<{
   path: string;
   view: ViewName;
 }> = [
-  { label: "Explore Data", path: "/explore", view: "explore" },
-  // { label: "Map", path: "/map", view: "map" },
+  { label: "Explore Concept", path: "/map", view: "map" },
+  { label: "Explore Digital Asset", path: "/explore", view: "explore" },
+
   // { label: "UserFeedback", path: "/edit", view: "edit" },
   // { label: "Edit Graph", path: "/edit", view: "edit" },
 ];
